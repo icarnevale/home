@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+@theme {
+  --color-primary-dim: #2e5d79;
+  --color-primary-fixed-dim: #a1cfef;
+  --color-on-error-container: #65000b;
+  --color-on-tertiary-fixed: #3d1d00;
+  --color-on-secondary-fixed-variant: #436a5c;
+  --color-on-primary: #ffffff;
+  --color-surface-container: #f4f5e2;
+  --color-primary-container: #afddfe;
+  --color-inverse-surface: #0d0f08;
+  --color-surface: #fefdf1;
+  --color-tertiary-fixed-dim: #ee9f5b;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-bright: #fefdf1;
+  --color-on-tertiary-container: #5c2f00;
+  --color-outline-variant: #b7bca2;
+  --color-on-error: #ffffff;
+  --color-inverse-primary: #afddfe;
+  --color-secondary: #446c5e;
+  --color-on-surface: #353a26;
+  --color-secondary-fixed: #ccf8e5;
+  --color-secondary-container: #ccf8e5;
+  --color-tertiary-fixed: #feac67;
+  --color-on-tertiary-fixed-variant: #693600;
+  --color-on-background: #353a26;
+  --color-on-tertiary: #ffffff;
+  --color-primary: #3b6986;
+  --color-on-surface-variant: #626750;
+  --color-on-secondary-fixed: #264d40;
+  --color-tertiary-container: #feac67;
+  --color-tertiary: #945517;
+  --color-on-primary-container: #1e4f6b;
+  --color-error-dim: #70030f;
+  --color-secondary-dim: #386052;
+  --color-surface-container-low: #fafaeb;
+  --color-surface-tint: #3b6986;
+  --color-on-primary-fixed: #003c57;
+  --color-surface-variant: #e7ebcf;
+  --color-primary-fixed: #afddfe;
+  --color-surface-dim: #e0e6c5;
+  --color-error-container: #f56965;
+  --color-on-primary-fixed-variant: #2a5975;
+  --color-on-secondary: #ffffff;
+  --color-tertiary-dim: #85490a;
+  --color-secondary-fixed-dim: #bee9d7;
+  --color-outline: #7e836b;
+  --color-inverse-on-surface: #9d9d93;
+  --color-error: #b33938;
+  --color-on-secondary-container: #386052;
+  --color-background: #fefdf1;
+  --color-surface-container-highest: #e7ebcf;
+  --color-surface-container-high: #edf0d8;
+
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-label: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-surface);
+  color: var(--color-on-surface);
+  min-height: max(884px, 100dvh);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
